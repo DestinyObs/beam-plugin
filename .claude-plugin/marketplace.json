@@ -1,0 +1,8 @@
+{
+  "name": "cybercloud-beam",
+  "description": "Beam for coding agents",
+  "owner": { "name": "CyberCloud" },
+  "plugins": [
+    { "name": "beam", "source": "./", "description": "Deploy sites, apps and databases on Beam." }
+  ]
+}

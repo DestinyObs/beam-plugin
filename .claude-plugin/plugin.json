@@ -1,0 +1,9 @@
+{
+  "name": "beam",
+  "displayName": "Beam",
+  "version": "1.0.0",
+  "description": "Deploy sites, apps and databases on Beam: Beam's own tools, and how to use them well.",
+  "author": { "name": "CyberCloud", "url": "https://beam.cybercloud.net.ng" },
+  "homepage": "https://beam.cybercloud.net.ng/docs/mcp",
+  "keywords": ["deploy", "hosting", "databases", "logs"]
+}

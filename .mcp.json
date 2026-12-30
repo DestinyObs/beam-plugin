@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "beam": { "type": "http", "url": "https://api.beam.cybercloud.net.ng/mcp" }
+  }
+}
